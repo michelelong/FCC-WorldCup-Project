@@ -27,7 +27,7 @@ do
     # If team name isn't found, insert into teams
     if [[ -z $OPPONENT_ID ]]
     then
-      INSERT_WINNER=$($PSQL "INSERT INTO teams(name) VALUES ('$OPPONENT')")
+      INSERT_OPPONENT=$($PSQL "INSERT INTO teams(name) VALUES ('$OPPONENT')")
     fi
 
     # Now that teams have names and ids, start inserting the games
