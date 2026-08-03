@@ -20,6 +20,8 @@ MAIN_MENU(){
 
   read SERVICE_ID_SELECTED
 
+# if service # is 1-5, go to the customer service function
+# else repeat the menu with message
   case $SERVICE_ID_SELECTED in
     1|2|3|4|5) CUSTOMER_SERVICE ;;
     *) MAIN_MENU "I could not find that service. What would you like today?" ;;
